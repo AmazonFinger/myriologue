@@ -1,0 +1,25 @@
+{
+    "name": "Michael Obrien",
+    "age": 98,
+    "address": {
+        "street": "Benjamin Squares",
+        "city": "West Neilburgh",
+        "state": "Alaska",
+        "zip": "89262"
+    },
+    "contact": {
+        "phone": "268-566-1034x6443",
+        "servicePhone": "800356277"
+    },
+    "birthday": "1927-11-12",
+    "ip": "188.180.63.204",
+    "foo": "bar",
+    "profile": {
+        "about": "North past data. Throw school fact interview sport girl.\nWould film bank form. Rate discover if. Action final give recently board plant address.",
+        "bio": "Live security all western society. And human debate actually how method worry. Stage myself four collection lose size community."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
