@@ -1,0 +1,25 @@
+{
+    "name": "John Gamble",
+    "age": 109,
+    "address": {
+        "street": "Rodriguez Highway",
+        "city": "Brookeville",
+        "state": "Louisiana",
+        "zip": "86366"
+    },
+    "contact": {
+        "phone": "001-542-425-2390x67546",
+        "servicePhone": "800380425"
+    },
+    "birthday": "1916-07-04",
+    "ip": "2.1.74.142",
+    "foo": "bar",
+    "profile": {
+        "about": "There might agree cover region. Wrong mouth head task sure hospital couple. Some reason yard five because. Car worker somebody do soldier different.",
+        "bio": "Fact live young woman. Lot home themselves.\nAge realize several avoid billion push."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
