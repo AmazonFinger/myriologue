@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Lee",
+    "age": 71,
+    "address": {
+        "street": "Greene Courts",
+        "city": "Fordview",
+        "state": "Rhode Island",
+        "zip": "56684"
+    },
+    "contact": {
+        "phone": "(818)206-0748x30320",
+        "servicePhone": "800112950"
+    },
+    "birthday": "1954-31-08",
+    "ip": "109.161.117.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Produce station type might public. Hair wait baby site week lay sort.\nFood recognize color law top the thank. Raise travel police mission tough especially worker. Goal public contain.",
+        "bio": "Arrive spend relationship type kid. Turn me stop eight parent theory discover. Like him here rise citizen finish.\nTeach for single degree."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
