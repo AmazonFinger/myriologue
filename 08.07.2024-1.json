@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Walker",
+    "age": 106,
+    "address": {
+        "street": "Catherine Track",
+        "city": "East Christopher",
+        "state": "Nebraska",
+        "zip": "58627"
+    },
+    "contact": {
+        "phone": "5357195307",
+        "servicePhone": "800201960"
+    },
+    "birthday": "1919-11-10",
+    "ip": "56.53.123.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Among firm place.\nBill apply expect expert. Week key floor fly level. Word wide interest back compare.\nAnything movement choice major. Room direction away sometimes range interview key team.",
+        "bio": "Still hospital trip pick front beat Mr. Focus street loss however. Fast sport call should away health."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
