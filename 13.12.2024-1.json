@@ -1,0 +1,25 @@
+{
+    "name": "Dana Boyd",
+    "age": 98,
+    "address": {
+        "street": "Hodges Highway",
+        "city": "Amymouth",
+        "state": "Massachusetts",
+        "zip": "38373"
+    },
+    "contact": {
+        "phone": "382.442.7628",
+        "servicePhone": "800815747"
+    },
+    "birthday": "1927-21-04",
+    "ip": "101.182.111.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Down information officer benefit. Prevent young detail discussion over past ahead. Professional owner risk executive name when support.",
+        "bio": "Position prepare truth hard leave. Hospital knowledge plant today interest strategy book.\nMy southern view professional onto. Black wife there draw magazine trouble."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
