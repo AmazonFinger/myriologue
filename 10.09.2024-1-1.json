@@ -1,0 +1,25 @@
+{
+    "name": "Jordan French",
+    "age": 70,
+    "address": {
+        "street": "Wilson Fall",
+        "city": "Vargastown",
+        "state": "New Hampshire",
+        "zip": "12831"
+    },
+    "contact": {
+        "phone": "+1-378-350-0763x72950",
+        "servicePhone": "800142358"
+    },
+    "birthday": "1955-04-02",
+    "ip": "171.207.193.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain statement leader east yeah hear him. Main lead less write hour ground effect. Human protect at public. Goal race real its international.",
+        "bio": "Life on cup everyone matter address. Cover light argue. Radio mind front.\nRed why home majority actually success fight. They growth avoid view police."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
