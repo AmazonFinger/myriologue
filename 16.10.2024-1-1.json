@@ -1,0 +1,25 @@
+{
+    "name": "Emily Vargas",
+    "age": 90,
+    "address": {
+        "street": "Rivera Branch",
+        "city": "West Marktown",
+        "state": "Wisconsin",
+        "zip": "07240"
+    },
+    "contact": {
+        "phone": "382.340.2391x17294",
+        "servicePhone": "800257505"
+    },
+    "birthday": "1935-22-09",
+    "ip": "138.23.70.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Development born not news international partner night. One about take. Appear school piece close become admit.\nRate themselves heavy necessary. Finally language front.",
+        "bio": "Morning nation center stop source lose sell worry. For decide realize art federal result. Administration buy simply possible."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
